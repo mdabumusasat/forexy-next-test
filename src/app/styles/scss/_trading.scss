@@ -1,0 +1,409 @@
+/*** 
+
+====================================================================
+    Trading Section
+====================================================================
+
+***/
+
+.trading-section{
+    padding: 20px 0 90px;
+    position: relative;
+    .trading-one_bg{
+        top: -280px;
+    }
+}
+
+.trading-block_one{
+    position: relative;
+    margin-bottom: 30px;
+    .trading-block_one-inner{
+        position: relative;
+        border-radius: 10px;
+        @include transition(all 300ms ease);
+        border: 1px solid var(--gray-color);
+        &:hover{
+            border-color: var(--theme-color3);
+            .upper-box{
+                .icon{
+                    background-color: var(--theme-color1);
+                    span{
+                        color: var(--theme-color2);
+                        transform: scaleX(-1);
+                    }
+                }
+            }
+        }
+
+        &:hover .lower-box{
+            &:before{
+                height: 100%;
+                top: 0;
+            }
+        }
+
+        &:hover .lower-box li{
+            color: var(--theme-color-light);
+        }
+
+        &:hover .lower-box li span{
+            color: var(--theme-color1);
+        }
+
+        &:hover .lower-box .trading-btn{
+            color: var(--theme-color2);
+            background-color:  var(--theme-color1);
+        }
+    }
+    .upper-box{
+        position: relative;
+        padding: 30px 30px;
+        .bg{
+            opacity: 0.05;
+        }
+        .icon{
+            position: relative;
+            width: 95px;
+            height: 95px;
+            line-height: 95px;
+            text-align: center;
+            font-size: 38px;
+            border-radius: 100px;
+            display: inline-block;
+            @include transition(all 300ms ease);
+            background-color: var(--theme-color2);
+            span{
+                color: var(--theme-color1);
+                display: inline-block;
+                font-family: 'flaticon-forex';
+                @include transition(all 300ms ease);
+            }
+        }
+        .trading-block_one-title{
+            position: relative;
+            margin: 20px 0px 12px;
+            color: var(--theme-color-dark);
+        }
+        .trading-block_one-text{
+            color: var(--text-color);
+        }
+    }
+    .lower-box{
+        border-radius: 0 0 10px 10px;
+        position: relative;
+        padding:35px 30px;
+        @include for-xxs{
+            padding: 30px 15px;
+        }
+        @include transition(all 300ms ease);
+        background-color: #f1f3f3;
+        .trading-one_list{
+            position: relative;
+            li{
+                position: relative;
+                margin-bottom: 10px;
+                color: var(--text-color);
+                @include transition(all 300ms ease);
+                span{
+                    position: absolute;
+                    right: 0px;
+                    color: var(--theme-color3);
+                }
+                &:last-child {
+                    margin-bottom: 0;
+                }
+            }
+
+        }
+        .trading-btn{
+            position: relative;
+            padding: 13px 35px;
+            border-radius:5px;
+            margin-top: 35px;
+            display: inline-block;
+            font-weight: 600;
+            color: var(--theme-color2);
+            background-color: var(--theme-color-light);
+
+            @include for-xxs{
+                padding: 12px 25px;
+            }
+
+            i{
+                position: relative;
+                width: 34px;
+                height: 34px;
+                line-height: 34px;
+                border-radius:5px;
+                display:inline-block;
+                margin-left: 15px;
+                color: var(--theme-color1);
+                background-color: var(--theme-color2);
+            }
+        }
+        z-index: 0;
+        &:before{
+            background-color: var(--theme-color2);
+            border-radius: 0 0 10px 10px;
+            bottom: 0;
+            content: "";
+            height: 0;
+            position: absolute;
+            left: 0;
+            right: 0;
+            width: 100%;
+            @include transition(all 400ms ease);
+        }
+    }
+}
+
+/*** 
+
+====================================================================
+    Trading Two
+====================================================================
+
+***/
+
+.trading-two{
+    position: relative;
+    padding: 250px 0px 80px;
+
+    @include for-xs{
+        padding-top: 50px;
+    }
+
+    .trading-two_bg{
+        background-repeat: center top;
+        background-repeat: repeat-x;
+    }
+
+    .image-column{
+        position: relative;
+        margin-bottom: 30px;
+        @include for-lg{
+            order:2;
+            text-align: center;
+        }
+        .inner-column{
+            position: relative;
+            margin-left: -200px;
+            margin-right: -80px;
+            @include for-xl{
+                margin-left:0px;
+                margin-right:0px;
+            }
+        }
+    }
+
+    .content-column{
+        position: relative;
+        margin-bottom: 30px;
+        @include for-lg{
+            order:1;
+        }
+        .inner-column{
+            position: relative;
+            margin-left: 50px;
+            @include for-xl{
+                margin-left:0px;
+            }
+        }
+    }
+
+    .btn-box{
+        margin-top: 40px;
+    }
+
+}
+
+.trading-block_two{
+    position: relative;
+    margin-bottom: 20px;
+    &:hover{
+        .icon{
+            i{
+                transform: scaleX(-1);
+            }
+        }
+    }
+    .trading-block_two-inner{
+        position: relative;
+        padding-left: 80px;
+        display: flex;
+        gap: 60px;
+        flex-wrap: wrap;
+        align-items: center;
+        color: var(--theme-color2);
+        font-family: var(--heading-font-family);
+        font-size: 20px;
+        font-weight: 600;
+        @include media-breakpoint-down(xl){
+            gap: 30px;
+        }
+        @include for-xs{
+            gap: 5px;
+            br{
+                display: none;
+            }
+        }
+    }
+    .icon{
+        position: absolute;
+        left: 0px;
+        top: 0px;
+        width: 60px;
+        height: 60px;
+        font-size: 28px;
+        line-height: 60px;
+        text-align: center;
+        border-radius: 50px;
+        color: var(--theme-color1);
+        background-color: var(--theme-color3);
+        i{
+            display: inline-block;
+            @include transition(all 300ms ease);
+        }
+    }
+    .text{
+        position: relative;
+        padding-left: 30px;
+        border-left: 1px solid rgba($color: #000000, $alpha: 0.10);
+        @include for-xs{
+            border: none;
+            padding-left: 0px;
+        }
+    }
+}
+
+/*** 
+
+====================================================================
+    Trading Three
+====================================================================
+
+***/
+
+.trading-three{
+    position: relative;
+    z-index: 1;
+    padding: 100px 0px 0px;
+}
+
+.trading-block_three{
+    position: relative;
+    margin-bottom: 30px;
+    .trading-block_three-inner{
+        position: relative;
+        border-radius: 8px;
+        @include transition(all 300ms ease);
+        padding: 30px 30px 55px;
+        @include for-lg{
+            padding: 25px 25px 25px;
+            border: 1px solid rgba($color: #000000, $alpha: 0.10);
+        }
+        &:hover::before{
+            opacity: 0.08;
+        }
+        &::before{
+            position: absolute;
+            content: '';
+            left: 1px;
+            right: 1px;
+            bottom: 46px;
+            height: 27px;
+            z-index: 1;
+            background: url(/assets/images/background/trade-1-graph.png);
+            background-repeat: repeat-x;
+            transition: all 300ms ease;
+            @include for-lg{
+                opacity: 0;
+            }
+        }
+        .trading-block_three-icon{
+            position: relative;
+            line-height: 1em;
+            font-size: 38px;
+            display: inline-block;
+            color: var(--theme-color3);
+            @include transition(all 300ms ease);
+            font-family: 'flaticon-forex';
+        }
+        .text{
+            position: relative;
+            z-index: 2;
+            @include transition(all 300ms ease);
+        }
+        .more{
+            position: absolute;
+            right:36px;
+            bottom: 0px;
+            gap:5px;
+            @include for-lg{
+            }
+            .btn-title{
+            }
+            .icon-left,
+            .icon-right{
+                margin-left: -8px;
+            }
+            &:hover{
+                .btn-title{
+                }
+                .icon-left{
+                }
+            }
+        }
+        &:hover .trading-block_three-pattern{
+            opacity: 0;
+        }
+        &:hover .trading-block_three-hover{
+            opacity: 1;
+            visibility: visible;
+        }
+        &:hover .trading-block_three-graph{
+            opacity: 0.10;
+        }
+        &:hover h5{
+            color: var(--theme-color-light);
+            @include for-lg{
+                color: var(--theme-color2);
+            }
+        }
+        &:hover .text{
+            color: var(--theme-color4);
+        }
+        &:hover .trading-block_three-icon{
+            transform: rotateY(180deg);
+            color: var(--theme-color1);
+        }
+    }
+    .trading-block_three-pattern{
+        right: 0px;
+        bottom: 0px;
+        @include absolute;
+        @include background;
+        @include transition(all 300ms ease);
+        @include for-lg{
+            display: none;
+        }
+    }
+    .trading-block_three-hover{
+        opacity: 0;
+        right: 0px;
+        bottom: 0px;
+        visibility: hidden;
+        @include absolute;
+        @include background;
+        @include transition(all 300ms ease);
+        @include for-lg{
+            display: none;
+        }
+    }
+    .content-box{
+        align-items: center;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+}

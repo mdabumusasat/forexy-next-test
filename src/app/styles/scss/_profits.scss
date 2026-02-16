@@ -1,0 +1,202 @@
+/*** 
+
+====================================================================
+    Profits One
+====================================================================
+
+***/
+
+.profits-one{
+    position: relative;
+    padding:0px 0px 110px;
+
+    .auto-container{
+        max-width: 1600px;
+    }
+
+    .profits-bg{
+        position: absolute;
+        left: 50px;
+        top: 50px;
+        right: 50px;
+        bottom: 350px;
+        overflow: hidden;
+        border-radius: 10px;
+        background-color: var(--theme-light-background);
+        @include for-xl{
+            left:0px;
+            right:0px;
+            border-radius:0px;
+        }
+        @include for-md{
+            top: 0px;
+        }
+    }
+
+    .image-column{
+        position: relative;
+        .inner-column{
+            position: relative;
+            .image{
+                position: relative;
+                margin-left: -125px;
+                @include for-xl{
+                    margin-left: -100px;
+                }
+                @include for-md{
+                    margin-left: 0px;
+                    margin: 0 auto;
+                }
+            }
+        }
+        @include for-md{
+            order: 2;
+        }
+    }
+
+    .content-column{
+        position: relative;
+        .inner-column{
+            position: relative;
+            padding-top: 138px;
+            padding-left: 80px;
+            padding-bottom: 50px;
+            @include for-xl{
+                padding-left:0px;
+            }
+            @include for-md{
+                padding-top:80px;
+            }
+            .sec-title{
+                margin-bottom: 40px;
+            }
+        }
+
+        .btn-box{
+            position: relative;
+            margin-top: 25px;
+            @include for-sm{
+                margin-top: 0px;
+            }
+        }
+
+        @include for-md{
+            order: 1;
+        }
+
+    }
+
+    .profit-blocks{
+        position: relative;
+        &::before{
+            position: absolute;
+            content: '';
+            left: 47%;
+            top:0px;
+            bottom: 0px;
+            width: 1px;
+            border-right: 1px solid rgba($color: #000000, $alpha: 0.07);
+            @include for-lg{
+                left:48.5%;
+            }
+            @include for-md{
+                left:48.5%;
+            }
+            @include for-sm{
+                display: none;
+            }
+        }
+    }
+
+}
+
+
+
+.profit-block_one{
+    position: relative;
+    
+    @include for-sm{
+        margin-bottom: 30px;
+    }
+
+    .profit-block_one-inner{
+        position: relative;
+        color: var(--theme-color2);
+        font-family: var(--heading-font-family);
+        font-size: 20px;
+        font-weight: 600;
+        &:hover{
+            .icon{
+                i{
+                    transform: scaleX(-1);
+                }
+            }
+        }
+    }
+    .title{
+        color: var(--theme-color2);
+        display: block;
+        font-family: var(--heading-font-family);
+        font-size: 20px;
+        margin: 20px 0px 5px;
+        position: relative;
+    }
+    .icon{
+        background-color: var(--theme-color3);
+        border-radius: 50px;
+        font-size: 28px;
+        display: inline-block;
+        height: 60px;
+        line-height: 60px;
+        position: relative;
+        text-align: center;
+        width: 60px;
+        i{
+            color: var(--theme-color1);
+            @include transition(all 300ms ease);
+        }
+    }
+    .text{
+        color: var(--text-color);
+        font-size: var(--body-font-size);
+        margin-bottom: 0px;
+        padding-right: 25px;
+        position: relative;
+    }
+}
+
+
+.forex-box{
+    position: relative;
+    padding: 100px 15px;
+    text-align: center;
+    overflow:hidden;
+    border-radius: 0px 15px 15px 15px;
+
+    .forex-play-box{
+        position: relative;
+        display: flex;
+        gap: 20px;
+        margin-top: 30px;
+        align-items: center;
+        justify-content: center;
+
+        @include for-xs{
+            .arrow{
+                display: none;
+            }
+        }
+
+        .play-now-two{
+            color: var(--theme-color2);
+            background-color: var(--theme-color1);
+        }
+
+        .play{
+            position: relative;
+            font-weight: 600;
+            color: var(--theme-color-light);
+        }
+
+    }
+}

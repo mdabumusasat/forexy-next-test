@@ -1,0 +1,1 @@
+export const SITE_NAME = "Forexy | Forex Trading Business React Next JS Template";

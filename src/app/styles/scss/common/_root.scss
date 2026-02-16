@@ -1,0 +1,104 @@
+//Root
+@function hexToRGB($hex) {
+  @return red($hex), green($hex), blue($hex);
+}
+
+//main theme colors
+$theme-color1: #ddff93;
+$theme-color2: #003f2f;
+$theme-color3: #018599;
+$theme-color4: #a0b1ac;
+$theme-color5: #f1f3f3;
+$theme-color6: #45DA00;
+:root {
+
+  //theme color
+  --theme-color-white: #ffffff;
+  --theme-color-white-rgb: 255,255,255;
+  --theme-color-light: #ffffff;
+  --theme-white-bg: #ffffff;
+  --theme-color-dark: #000000;
+	
+  --theme-color1: #{$theme-color1};
+  --theme-color2: #{$theme-color2};
+  --theme-color3: #{$theme-color3};
+  --theme-color4: #{$theme-color4};
+  --theme-color5: #{$theme-color5};
+  --theme-color6: #{$theme-color6};
+
+  //rgb version of those theme colors
+  --theme-color1-rgb: #{hexToRGB($theme-color1)};
+  --theme-color2-rgb: #{hexToRGB($theme-color2)};
+  --theme-color3-rgb: #{hexToRGB($theme-color3)};
+  --theme-color4-rgb: #{hexToRGB($theme-color4)};
+  --theme-color5-rgb: #{hexToRGB($theme-color5)};
+
+  --theme-color1-text-color: #fff;
+  --theme-color2-text-color: #fff;
+  --theme-color3-text-color: #fff;
+
+  // Gradient 1
+  --gradient-1: linear-gradient(to right, var(--theme-color2) 0%, rgba(255,255,255,0) 100%);
+
+  //text heading color
+  --text-color:         #62736f;
+  --gray-color:         #DDE3E3;
+  --headings-color:     var(--theme-color2);
+  --link-color:         var(--theme-color2);
+  --link-hover-color:   var(--theme-color1);
+
+
+  //font family
+  --body-font-family: "Plus Jakarta Sans", sans-serif;
+  --heading-font-family: 'GT Walsheim Pro';
+
+  //body
+  --body-font-size:   16px;
+  --body-line-height: 30px;
+  --body-font-weight: 400;
+
+  //heading font size + weight
+  --line-height-heading-h1: 1em;
+  --line-height-heading: 1.2em;
+  --line-height-heading-small: 1.4em;
+
+  --h1-font-size: 80px;
+  --h2-font-size: 48px;
+  --h3-font-size: 38px;
+  --h4-font-size: 24px;
+  --h5-font-size: 20px;
+  --h6-font-size: 18px;
+
+  --h1-font-weight: 800;
+  --h2-font-weight: 700;
+  --h3-font-weight: 700;
+  --h4-font-weight: 700;
+  --h5-font-weight: 700;
+  --h6-font-weight: 600;
+
+  //section sub title
+  --sec-title-subtitle-color:       var(--text-color);
+  --sec-title-subtitle-font-size:   16px;
+  --sec-title-subtitle-font-family: var(--title-font);
+  --sec-title-subtitle-font-weight: 600;
+  --sec-title-subtitle-line-height: 1em;
+
+  //section title
+  --sec-title-color:        var(--headings-color);
+  --sec-title-font-size:    var(--h2-font-size);
+  --sec-title-font-family:  var(--title-font);
+  --sec-title-font-weight:  var(--h2-font-weight);
+
+  //news details page
+  --theme-light-background: #f1f3f3;
+  --theme-light-background-text-color: var(--headings-color);
+  --theme-black:        #131313;
+
+
+  //container
+  --container-width: 1200px;
+  --small-container-width: 1050px;
+  --large-container-width: 1550px;
+  --container-pt:    120px;
+  --container-pb:    120px;
+}

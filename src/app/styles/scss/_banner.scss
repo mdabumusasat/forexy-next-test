@@ -1,0 +1,658 @@
+/* Animate 1 */
+.swiper{
+  .animate-8,
+  .animate-7,
+  .animate-6,
+  .animate-5,
+  .animate-4,
+  .animate-3,
+  .animate-2,
+  .animate-1{
+    opacity: 0;
+    transform: translateY(100px);
+    transition: all 500ms ease;
+  }
+  .animate-x {
+    opacity: 0;
+    transform: translateX(100px);
+    transition: all 500ms ease;
+  }
+  .swiper-slide-active{
+    .animate-x {
+      opacity: 1;
+      transition-delay: 300ms;
+      transform: translateX(0);
+    }
+  }
+  .swiper-slide-active{
+    .animate-x,
+    .animate-8,
+    .animate-7,
+    .animate-6,
+    .animate-5,
+    .animate-4,
+    .animate-3,
+    .animate-2,
+    .animate-1 {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .animate-2 {
+      transition-delay: 300ms;
+    }
+    .animate-3 {
+      transition-delay: 600ms;
+    }
+    .animate-4 {
+      transition-delay: 900ms;
+    }
+    .animate-5 {
+      transition-delay: 1200ms;
+    }
+    .animate-6 {
+      transition-delay: 1500ms;
+    }
+    .animate-7 {
+      transition-delay: 1800ms;
+    }
+    .animate-8 {
+      transition-delay: 2100ms;
+    }
+  }
+}
+
+/*** 
+
+====================================================================
+  Banner Section
+====================================================================
+
+***/
+
+.banner-section {
+  background-color: var(--theme-color2);
+  position: relative;
+  z-index: 1;
+  .shadow-1{
+    @include overlay;
+    background-position: right top;
+    background-repeat: no-repeat;
+  }
+  .shadow-2{
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    bottom: -200px;
+    background-position: left bottom;
+    background-repeat: no-repeat;
+  }
+  .banner-info{
+    background-color: var(--theme-color1);
+    padding: 11px 15px;
+    position: relative;
+    .banner-info_inner{
+      margin: 0 auto;
+      max-width: 1500px;
+      position: relative;
+      @include flex-between;
+    }
+    .text{
+      align-items: center;
+      color: var(--theme-color2);
+      display: flex;
+      gap: 7px;
+      position: relative;
+      @include media-breakpoint-down(lg){
+        font-size: 14px;
+      }
+    }
+    .right-box{
+      font-size: 20px;
+      font-weight: 500;
+      @include flex-center;
+      color: var(--theme-color-dark);
+      .banner-rating{
+        border-left: 1px solid rgba($color: #000000, $alpha: 0.10);
+        margin-left: 25px;
+        padding-left: 25px;
+        position: relative;
+        span{
+          color: var(--theme-color2);
+        }
+      }
+      i{
+        font-size: 14px;
+        font-style: normal;
+        margin-left: 20px;
+      }
+      @include media-breakpoint-down(lg){
+        font-size: 14px;
+      }
+    }
+    @include media-breakpoint-down(md){
+      display: none;
+    }
+  }
+  .auto-container{
+    max-width: 1850px;
+  }
+  .inner-container{
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    border:1px solid var(--theme-color1);
+  }
+  .bg-slide-1{
+    border-radius: 10px;
+    background-image: url(/assets/images/banner/slide-1.jpg);
+    &::before{
+      content: '';
+      @include overlay;
+      background: var(--gradient-1);
+    }
+    @include media-breakpoint-down(lg){
+      border-radius: 0px;
+    }
+  }
+  .nav-box {
+    bottom: 65px;
+    border-radius: 50px;
+    display: flex;
+    gap: 16px;
+    height: 66px;
+    left: 59%;
+    position: absolute;
+    transform: translateX(-50%);
+    width: 142px;
+    z-index: 3;
+    @media (max-width: 1799.98px){
+      left: 45%;
+    }
+    @include for-xl{
+      bottom: 35px;
+      left: 50px;
+      transform: translateX(0%);
+    }
+    @include media-breakpoint-down(md){
+      left: 20px;
+    }
+    .swiper-button-prev,
+    .swiper-button-next {
+      width: 56px;
+      height: 56px;
+      font-size: 20px;
+      border-radius: 50%;
+      @include flex-center;
+      border: 1px solid var(--theme-color-light);
+      color: var(--theme-color-light);
+      @include transition(all 300ms ease);
+      &:after {
+        display: none;
+      }
+      &:hover {
+        color: var(--theme-color2);
+        border-color: var(--theme-color1);
+        background-color: var(--theme-color1);
+      }
+    }
+  }
+  .outer-box {
+    position: relative;
+    padding: 15px 15px;
+    @include media-breakpoint-down(lg){
+      padding: 0px 0px;
+    }
+    .inner-box {
+      position: relative;
+      padding: 180px 190px 200px 120px;
+      @include for-xl{
+        padding:120px 100px 180px 50px;
+      }
+      @include media-breakpoint-down(md){
+        padding: 100px 30px 100px 30px;
+      }
+      @media (max-width: 374px){
+        padding: 50px 30px;
+      }
+    }
+    .content-column {
+      @include media-breakpoint-down(xl){
+        margin-bottom: 50px;
+      }
+      .inner-column {
+        position: relative;
+        .title {
+          position: relative;
+          line-height: 90px;
+          margin-bottom: 30px;
+          text-transform: uppercase;
+          color: var(--theme-color-light);
+          @include for-xxl{
+            font-size: 75px;
+            line-height: 90px;
+          }
+          @include media-breakpoint-down(xl){
+            font-size: 70px;
+            line-height: 80px;
+          }
+          @include media-breakpoint-down(lg){
+            font-size: 50px;
+            line-height: 60px;
+          }
+          @include media-breakpoint-down(md){
+
+          }
+          @include for-sm{
+            font-size: 30px;
+            line-height: 40px;
+            br{
+              display: none;
+            }
+          }
+          span {
+            position: relative;
+            color: var(--theme-color1);
+            &::before{
+              position: absolute;
+              content: '';
+              left: 0px;
+              bottom: 0px;
+              width: 532px;
+              height: 15px;
+              background-image: url(/assets/images/banner/vector.png);
+              @include for-xxl{
+                display: none;
+              }
+            }
+          }
+        }
+        .text {
+          position: relative;
+          max-width: 600px;
+          margin-bottom: 40px;
+          color: var(--theme-color-light);
+          @include media-breakpoint-down(xl){
+
+          }
+          @include media-breakpoint-down(md){
+
+          }
+        }
+        .btn-box {
+          position: relative;
+          @include media-breakpoint-down(xl){
+            justify-content: center;
+          }
+
+        }
+      }
+    }
+    .image-column {
+      .inner-column {
+        position: relative;
+        text-align: right;
+        @include media-breakpoint-down(xl){
+          text-align: center;
+        }
+        .text-circle-box {
+          margin-top: 80px;
+          position: relative;
+          z-index: 1;
+          @include media-breakpoint-down(xl){
+            margin-left: 0;
+            margin-right: auto;
+            margin-top: 0;
+          }
+          @include media-breakpoint-down(sm) {
+            display: none;
+          }
+          .outer-circle {
+            background-color:var(--theme-color3); // cyan shade
+            border-radius: 50%;
+            height: 146px;
+            margin-left: auto;
+            position: relative;
+            overflow: visible;
+            width: 146px;
+            @include media-breakpoint-down(xl){
+              margin-left: 0;
+              margin-right: auto;
+            }
+          }
+          /* Rotating text ring */
+          .rotating-ring {
+            height: 100%;
+            left: 0;
+            position: absolute;
+            top: 0;
+            transform-origin: center;
+            width: 100%;
+            animation: spin 12s linear infinite;
+          }
+          @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+          }
+          svg {
+            width: 100%;
+            height: 100%;
+          }
+          text {
+            font-size: 17px;
+            fill:var(--theme-color-white);
+            letter-spacing: 8px;
+            text-transform: uppercase;
+          }
+          /* Center icon */
+          .center-icon {
+            align-items: center;
+            border-radius: 50%;
+            color: var(--theme-color1);
+            display: flex;
+            height: 60px;
+            justify-content: center;
+            left: 50%;
+            position: absolute;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 60px;
+            i {
+              font-size: 30px;
+              color: var(--theme-color1);
+            }
+          }
+        }
+      }
+    }
+  }
+  .bottom-box {
+    position: absolute;
+    right: 100px;
+    bottom: 0px;
+    width: 538px;
+    z-index: 10;
+    gap: 35px;
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 126px;
+    overflow: hidden;
+    padding-left:140px;
+    align-items: center;
+    border-radius: 5px 5px 0px 0px;
+    background-color: var(--theme-color-light);
+    @include media-breakpoint-down(lg){
+      right:0px;
+    }
+    @include media-breakpoint-down(md){
+      display: none;
+    }
+    .vector-icon{
+      position: absolute;
+      left: 0px;
+      top: 0px;
+      width: 101px;
+      height: 126px;
+      line-height: 126px;
+      text-align: center;
+      background-color: var(--theme-color1);
+    }
+    .text {
+      position: relative;
+      line-height: 30px;
+      color: var(--theme-color2);
+      text-transform: capitalize;
+      display: flex;
+      align-items: center;
+      @include media-breakpoint-down(md){
+        justify-content: center;
+      }
+    }
+    .totals{
+      position: relative;
+      font-size: 24px;
+      font-weight: 500;
+      padding: 15px 0px 15px 25px;
+      color: var(--theme-color3);
+      border-left: 1px solid rgba($color: #000000, $alpha: 0.10);
+    }
+  }
+}
+
+/*** 
+
+====================================================================
+  Banner Section Two
+====================================================================
+
+***/
+
+.banner-two {
+  position: relative;
+  padding-top: 140px;
+  background-color: var(--theme-color2);
+  .auto-container{
+    position: relative;
+  }
+  .banner-slide{
+    overflow: hidden;
+  }
+  .bottom-box{
+    position: absolute;
+    left: 0px;
+    bottom: 0px;
+    gap: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 20px 0px 20px 30px;
+    @include for-xl{
+      left:20px;
+    }
+    @include for-xs{
+      display: none;
+    }
+    &::before{
+      position: absolute;
+      content: '';
+      left: 0px;
+      top:0px;
+      right: 70px;
+      bottom: 0px;
+      border-radius: 5px 5px 0px 0px;
+      background-color: var(--theme-color-light);
+    }
+    .text{
+      position: relative;
+      font-weight: 500;
+      font-size: 60px;
+      line-height: 1em;
+      color: var(--theme-color3);
+      sub{
+        position: relative;
+        top: -5px;
+        font-size: 30px;
+        text-transform: uppercase;
+      }
+    }
+    .market{
+      position: relative;
+      font-weight: 500;
+      font-family: var(--heading-font-family);
+      color: var(--theme-color2);
+      font-size:24px;
+    }
+    .icon{
+      position: relative;
+      width: 101px;
+      height: 88px;
+      bottom: -20px;
+      font-size: 44px;
+      line-height: 88px;
+      text-align: center;
+      display: inline-block;
+      color: var(--theme-color2);
+      border-radius: 5px 5px 0px 0px;
+      font-family: 'flaticon-forex';
+      background-color: var(--theme-color1);
+    }
+  }
+  .color-layer{
+    background-color: var(--theme-color1);
+    bottom: 0px;
+    left: 0px;
+    position: absolute;
+    top: 73px;
+    width: 540px;
+    @include for-xl{
+      width: 400px;
+    }
+    @include for-lg{
+      width: 150px;
+    }
+    @include for-md{
+      display: none;
+    }
+  }
+  .pattern-layer{
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    bottom: 0px;
+    height: 482px;
+    background-repeat: repeat-x;
+    @include media-breakpoint-down(xl){
+      display: none;
+    }
+  }
+  .pattern-layer-two{
+    position: absolute;
+    left: 0px;
+    top:100px;
+    right: 0px;
+    bottom: 0px;
+    background-repeat: no-repeat;
+  }
+  .shadow-layer{
+    @include overlay;
+    background-position: right top;
+    background-repeat: no-repeat;
+  }
+  .shadow-layer-two{
+    @include overlay;
+    background-position: center right;
+    background-repeat: no-repeat;
+    @include for-sm{
+      display: none;
+    }
+  }
+  .graph-layer{
+    position: absolute;
+    right: 0px;
+    bottom: 80px;
+    width: 658px;
+    height: 365px;
+    background-repeat: repeat-x;
+    @include media-breakpoint-down(xl){
+      display:none;
+    }
+  }
+  .image-column{
+    position: relative;
+    .image{
+      position: relative;
+      margin-left: -120px;
+      img{
+        max-width: inherit;
+        @include for-sm{
+          max-width: 100%;
+        }
+      }
+      @include for-xl{
+        margin-left: -30px;
+      }
+      @include for-lg{
+        margin-bottom: 0px;
+        margin-left: 0px;
+      }
+    }
+    @include for-lg{
+      order:2;
+      text-align: center;
+      margin-left: 0px;
+    }
+  }
+  .content-column{
+    position: relative;
+    .inner-column{
+      position: relative;
+      padding-top: 120px;
+      @media (max-width: 1299.98px){
+        padding-left: 70px;
+      }
+      @include media-breakpoint-down(xl){
+        padding-left: 0;
+        padding-bottom: 150px;
+      }
+      .title {
+        position: relative;
+        margin-bottom: 30px;
+        font-size: 100px;
+        text-transform: uppercase;
+        font-weight: 800;
+        color: var(--theme-color-light);
+        @include for-xl{
+          max-width: 80%;
+          margin: 0 auto 15px;
+        }
+        @include for-lg{
+          font-size:70px;
+          line-height: 80px;
+        }
+        @include for-sm{
+          font-size:50px;
+          line-height: 60px;
+        }
+        span {
+          position: relative;
+          display:block;
+          color: var(--theme-color1);
+          @include media-breakpoint-down(xl){
+            display: inline-block;
+          }
+          @include for-md{
+            display: contents;
+          }
+        }
+      }
+      .text {
+        position: absolute;
+        right: -120px;
+        top: 240px;
+        opacity:0.80;
+        max-width: 600px;
+        margin-bottom: 40px;
+        color: var(--theme-color-light);
+        @include for-xl{
+          position: relative;
+          right: auto;
+          top:auto;
+          margin-bottom: 25px;
+        }
+        @include for-lg{
+          margin: 0 auto;
+          margin-bottom: 25px;
+        }
+      }
+      .btn-box {
+        position: relative;
+        @include media-breakpoint-down(xl){
+          justify-content: center;
+        }
+      }
+    }
+    @include for-lg{
+      text-align: center;
+    }
+  }
+}

@@ -1,0 +1,108 @@
+/*** 
+
+====================================================================
+    Team Section
+====================================================================
+
+***/
+
+.team-section {
+  position: relative;
+  padding: 100px 0px 70px;
+}
+
+.team-block_one {
+  margin-bottom: 30px;
+  position: relative;
+  z-index: 1;
+  .inner {
+    position: relative;
+    .image_outer {
+      position: relative;
+      .image {
+        position: relative;
+        overflow: hidden;
+        img {
+          display: block;
+          object-fit: cover;
+          position: relative;
+          width: 100%;
+          @media (max-width: 475.98px){
+            height: 240px;
+          }
+        }
+      }
+    }
+    &:hover {
+      .shares {
+        .team-socials {
+          transform: scale(1, 1);
+        }
+        .share-icon {
+          background-color: var(--theme-color2);
+          color: var(--theme-color-light);
+        }
+      }
+    }
+    .shares {
+      bottom: 15px;
+      display: inline-block;
+      position: absolute;
+      right: 15px;
+      text-align: center;
+      .share-icon {
+        background-color: var(--theme-color-light);
+        border-radius: 0px;
+        color: var(--theme-color2);
+        font-size: 18px;
+        height: 50px;
+        line-height: 50px;
+        position: relative;
+        width: 50px;
+        @include transition(all 300ms ease);
+      }
+      .team-socials {
+        bottom: 100%;
+        left: 0px;
+        position: absolute;
+        transform: translateX(-50%);
+        width: 50px;
+        @include transition(all 500ms ease);
+        transform: scale(0, 1);
+        a {
+          background-color: var(--theme-color-light);
+          color: var(--theme-color2);
+          display: block;
+          font-size: 18px;
+          height: 50px;
+          line-height: 50px;
+          margin: 5px 0px;
+          position: relative;
+          width: 50px;
+          &:hover {
+            background-color: var(--theme-color2);
+            color: var(--theme-color-light);
+          }
+        }
+      }
+    }
+  }
+  .content {
+    padding-top: 25px;
+    position: relative;
+    .title {
+      font-weight: 500;
+      margin-bottom: 5px;
+      position: relative;
+      a {
+        color: var(--theme-color2);
+      }
+    }
+    .designation {
+      color: var(--text-color);
+      font-weight: 500;
+      margin-top: 5px;
+      position: relative;
+    }
+  }
+}

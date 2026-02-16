@@ -1,0 +1,281 @@
+/*** 
+
+====================================================================
+  Process Section
+====================================================================
+
+***/
+
+.process-section {
+    position: relative;
+    padding: 0px 0 200px;
+
+  @include for-md{
+      .sec-title br{
+        display: none;
+      }
+  }
+
+  @include for-sm{
+    padding-bottom: 90px;
+  }
+
+  .process-bg{
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: -520px;
+    bottom: 0px;
+    background-repeat: no-repeat;
+  }
+  .content-box-upper{
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+  }
+
+}
+
+.process-block_one{
+  position: relative;
+  @include for-lg{
+    margin-bottom: 25px;
+  }
+  .process-block_one-inner{
+    position: relative;
+    text-align: center;
+
+    &:hover{
+      .process-block_one-icon-outer {
+        &::before{
+          opacity: 0;
+        }
+        &::after{
+          opacity: 1;
+        }
+      }
+      .process-block_one-icon{
+        transform: rotateY(180deg);
+        color: var(--theme-color2);
+        background-color: var(--theme-color1);
+      }
+    }
+
+    &::before{
+      position: absolute;
+      content: '';
+      left: 87%;
+      top: 70px;
+      width: 92px;
+      height: 58px;
+      background: url(/assets/images/icons/arrow-3.svg);
+
+      @include for-lg{
+        display:none;
+      }
+
+    }
+
+    .process-block_one-number{
+      position: absolute;
+      right: 0px;
+      top: 0px;
+      z-index: 1;
+      width: 56px;
+      height: 56px;
+      font-size: 16px;
+      line-height: 56px;
+      text-align: center;
+      border-radius: 50px;
+      display: inline-block;
+      color: var(--theme-color1);
+      font-family: var(--body-font-family);
+      font-weight:700;
+      background-color: var(--theme-color2);
+    }
+
+  }
+
+  .process-block_one-icon-outer{
+    position: relative;
+    display: inline-block;
+      &::before{
+        position: absolute;
+        content: '';
+        left: -4px;
+        right: 0px;
+        bottom: -10px;
+        height: 42px;
+        background: url(/assets/images/icons/process-curve.png);
+        background-position: center top;
+        background-repeat: no-repeat;
+        @include transition(all 300ms ease);
+      }
+      &::after{
+        position: absolute;
+        content: '';
+        left: -4px;
+        right: 0px;
+        bottom: -10px;
+        height: 41px;
+        background: url(/assets/images/icons/process-curve2.png);
+        background-position: center top;
+        background-repeat: no-repeat;
+        opacity: 0;
+        @include transition(all 300ms ease);
+      }
+    .process-block_one-icon{
+      position: relative;
+      width: 170px;
+      height: 200px;
+      margin: 0 auto;
+      font-size: 60px;
+      line-height: 200px;
+      color: var(--theme-color3);
+      font-family: 'flaticon-forex';
+      background-color: #f1f3f3;
+      @include transition(all 300ms ease);
+      -webkit-mask-image: url(/assets/images/resource/process1-shape1.png);
+      -webkit-mask-position: left top;
+      -webkit-mask-repeat: no-repeat;
+    }
+  }
+
+   .process-block_one-title{
+      margin-top: 25px;
+      color: var(--theme-color2);
+    }
+
+    &:last-child .process-block_one-inner::before{
+      display: none;
+    }
+
+}
+
+
+/*** 
+
+====================================================================
+  Process Section Two
+====================================================================
+
+***/
+
+.process-section-two {
+  padding: 60px 0;
+  .outer-box {
+    background-color: #0a0d12;
+    border-radius: 30px;
+    padding: 120px 30px;
+    max-width: 1819px;
+    margin: 0 auto;
+  }
+}
+
+
+.process-box-two {
+  .process-wrapper{
+    position: relative;
+    --indicator-top: 0;
+    &:after{
+      background: linear-gradient(180deg, #DDFF93 0%, #0A0D12 100%);
+      border-radius: 4px;
+      content: "";
+      height: 185px;
+      left: 21px;
+      position: absolute;
+      top: var(--indicator-top);
+      transition: top 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+      width: 6px;
+      @include transition(all 300ms ease);
+    }
+    &:hover{
+      &:after{
+        opacity: 1;
+      }
+    }
+    .step{
+      margin-bottom: 46px;
+      padding-left: 80px;
+      position: relative;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      &:before{
+        background-color: rgba(var(--theme-color-white-rgb), 0.1);
+        border-radius: 20px;
+        bottom: 0;
+        content: "";
+        left: 21px;
+        position: absolute;
+        height: calc(100% + 50px);
+        top: 0;
+        width: 6px;
+      }
+      &:last-child {
+        &:before{
+          height: 0;
+        }
+      }
+      @include media-breakpoint-down(sm){
+        margin-bottom: 30px;
+      }
+      @media (max-width: 399.98px){
+        padding-left: 60px;
+      }
+      &:hover, &.active{
+        .count{
+          background-color: var(--theme-color1);
+          color: var(--theme-color2);
+        }
+      }
+      .count{
+        background-color: var(--theme-color2);
+        border-radius: 50%;
+        color: #fff;
+        font-weight: 500;
+        left: 0;
+        position: absolute;
+        top: 0px;
+        height: 50px;
+        line-height: 50px;
+        text-align: center;
+        width: 50px;
+        z-index: 1;
+        @include transition(all 300ms ease);
+      }
+      .step-count {
+        color: #6D727C;
+        line-height: 1;
+        margin-bottom: 7px;
+      }
+      .title{
+        color: var(--theme-color-white);
+        font-family: var(--body-font-family);
+        letter-spacing: -0.03em;
+        margin-bottom: 15px;
+        @media (max-width: 399.98px){
+          font-size: 20px;
+        }
+      }
+      .text{
+        color: rgba(var(--theme-color-white-rgb), 0.6);
+        font-weight: 500;
+        letter-spacing: -0.02em;
+        max-width: 516px;
+      }
+    }
+    /* Step positions for indicator */
+    .step[data-step="1"] {
+      --step-position: 0;
+    }
+    .step[data-step="2"] {
+      --step-position: 60px;
+    }
+    .step[data-step="3"] {
+      --step-position: 120px;
+    }
+    .step[data-step="4"] {
+      --step-position: 180px;
+    }
+  }
+}

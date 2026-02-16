@@ -1,0 +1,78 @@
+/*** 
+
+====================================================================
+Section Title
+====================================================================
+
+***/
+
+.sec-title {
+    position: relative;
+    margin-bottom: 50px;
+    
+    .sub-title{
+        position: relative;
+        letter-spacing: 2px;
+        color: var(--theme-color3);
+        font-size: var(--sec-title-subtitle-font-size);
+        font-weight: var(--sec-title-subtitle-font-weight);
+        line-height: var(--sec-title-subtitle-line-height);
+        display: inline-block;
+        margin-bottom: 20px;
+        font-family: var(--heading-font-family);
+        text-transform: uppercase;
+        &.style-three{
+          color: var(--theme-color2);
+        }
+    }
+    
+    h2 {
+        position: relative;
+        display: block;
+        font-size: var(--sec-title-font-size);
+        color: var(--sec-title-color);
+        font-weight: var(--sec-title-font-weight);
+        
+        margin-bottom: 0;
+        z-index: 2;
+        @include media-breakpoint-down(xl){
+          font-size: 44px;
+        }
+        @include media-breakpoint-down(sm){
+          font-size: 36px;
+          br {
+            display: none;
+        }
+      }
+    }
+    .text {
+        position: relative;
+        margin-top: 25px;
+        line-height: 30px;
+        font-weight: 400;
+        color: var(--text-color);
+    }
+    
+    &.light{
+      .style-two{
+        color: var(--theme-color1) !important;
+      }
+    }
+
+    &.light{
+        .text,
+        h2,
+        h1{
+          color: var(--theme-color-light);
+        }
+
+        .sub-title{
+          color: var(--theme-color4);
+        }
+    }
+
+    &.centered{
+      text-align: center;
+    }
+
+}

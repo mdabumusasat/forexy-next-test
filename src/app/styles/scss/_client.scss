@@ -1,0 +1,105 @@
+/*** 
+
+====================================================================
+  Client Section
+====================================================================
+
+***/
+
+.client-section {
+    position: relative;
+    z-index: 3;
+    .outer-box {
+        position: relative;
+        border: 1px solid #E6E0FA;
+        padding: 0px 38px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        @include media-breakpoint-down(lg){
+            flex-direction: column;
+            padding: 25px 15px;
+        }
+        .title-box {
+            position: relative;
+            max-width: 216px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: flex-end;
+            padding-top: 50px;
+            padding-bottom: 50px;
+            padding-right: 40px;
+            margin-right: 25px;
+            @include for-md{
+                padding: 0px;
+            }
+            @include media-breakpoint-down(lg){
+                padding-right: 0;
+                margin-right: 0;
+                max-width: 100%;
+                margin-bottom: 30px;
+            }
+            &:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 1px;
+                height: 100%;
+                background-color: #E6E0FA;
+                @include media-breakpoint-down(lg){
+                    display: none;
+                }
+            }
+            .title {
+                margin-bottom: 0;
+                color: var(--theme-color2);
+                @include media-breakpoint-down(lg){
+                    br {display: none;}
+                }
+                @include media-breakpoint-down(sm){
+                    font-size: 18px;
+                }
+            }
+            .icon {
+                position: relative;
+                margin-left: 20px;
+                color: var(--theme-color3);
+                font-size: 24px;
+            }
+        }
+        .marquee-box {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            .marquee {
+                position: relative;
+                @include flex-between;
+                gap: 90px;
+                animation: marquee 10s linear infinite;
+                @include media-breakpoint-down(sm){
+                    gap: 40px;
+                }
+            }
+        }
+    }
+}
+
+.client-block {
+    position: relative;
+    max-width: 100%;
+    flex-shrink: 0;
+    .image {
+        margin-bottom: 0;
+    }
+}
+
+// Keyframes
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
