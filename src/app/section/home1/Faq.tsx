@@ -29,10 +29,10 @@ const faqData = [
 ];
 
 const FaqSection = () => {
-  const [activeId, setActiveId] = useState(null);
+  const [activeId, setActiveId] = useState<number | null>(1);
 
-  const toggleAccordion = (id) => {
-    setActiveId((prev) => (prev === id ? null : id));
+  const toggleAccordion = (index: number) => {
+    setActiveId((prev) => (prev === index ? null : index));
   };
 
   return (
